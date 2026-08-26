@@ -33,7 +33,7 @@ Download the Yocto Project BSP
 ```
 $: mkdir <release>
 $: cd <release>
-$: repo init -u https://github.com/nxp-imx/imx-manifest -b <branch name> [ -m <release manifest>]
+$: repo init -u https://github.com/debix-tech/imx-manifest -b <branch name> [ -m <release manifest>]
 $: repo sync
 ```
 
@@ -42,17 +42,9 @@ Each branch has detailed READMEs describing exact syntax.
 Examples
 --------
 
-To download the 6.12.20-2.0.0 release
-```
-$: repo init -u https://github.com/nxp-imx/imx-manifest -b imx-linux-walnascar -m imx-6.12.20-2.0.0.xml
-```
-To download the 6.12.34-2.1.0 release
-```
-$: repo init -u https://github.com/nxp-imx/imx-manifest -b imx-linux-walnascar -m imx-6.12.34-2.1.0.xml
-```
 To download the 6.12.49-2.2.0 release
 ```
-$: repo init -u https://github.com/nxp-imx/imx-manifest -b imx-linux-walnascar -m imx-6.12.49-2.2.0.xml
+$: repo init -u https://github.com/debix-tech/imx-manifest -b imx-linux-walnascar -m imx-6.12.49-2.2.0_debix.xml
 ```
 
 Setup the build folder for a BSP release:
@@ -62,13 +54,8 @@ Note: The remaining instructions are for setting up a BSP release only. For sett
 up a demo, please see `imx-manifest/README-<demo>` for further instructions.
 
 ```
-$: [MACHINE=<machine>] [DISTRO=fsl-imx-<backend>] source ./imx-setup-release.sh -b bld-<backend>
-
-<machine>   defaults to `imx6qsabresd`
-<backend>   Graphics backend type
-    xwayland    Wayland with X11 support - default distro
-    wayland     Wayland
-    fb          Framebuffer (not supported for mx8)
+$: [MACHINE=<machine>] [DISTRO=fsl-imx-<backend>] source ./imx-setup-release.sh -b build-debix
+ 
 ```
 
 Note: If the poky community distro is used, then build breaks will happen with some
@@ -77,7 +64,7 @@ components using our `meta-imx` layer.
 Examples:
 - Setup for XWayland.
 ```
-$: MACHINE=imx8mnevk DISTRO=fsl-imx-xwayland source ./imx-setup-release.sh -b bld-xwayland
+$: EULA=1 DISTRO=debix-xwayland MACHINE=imx8mp-debix-model-a source imx-setup-release.sh -b build-debix
 ```
 
 Build an image:
