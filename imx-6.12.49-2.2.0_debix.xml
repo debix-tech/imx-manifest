@@ -37,7 +37,7 @@
   <project name="meta-virtualization" remote="yp" path="sources/meta-virtualization" revision="38008d99d5bedc7d9769b9e95e3d6019a2df1698" upstream="walnascar" />
 
   <project name="meta-imx" remote="imx" path="sources/meta-imx" revision="refs/tags/rel_imx_6.12.49_2.2.0" upstream="walnascar-6.12.49-2.2.0"/>
-  <project name="meta-debix" remote="debix" path="sources/meta-debix" revision="64a75c0b5556cd68adaa6fa775b11d61c30f166a" upstream="walnascar-6.12.49-2.2.0">
+  <project name="meta-debix" remote="debix" path="sources/meta-debix" revision="dbf03e8ba2f744370d3f4d9064b62d63f5cc01e8" upstream="walnascar-6.12.49-2.2.0">
      <linkfile src="tools/imx-setup-release.sh" dest="imx-setup-release.sh" />
      <linkfile src="README.md" dest="README.md" />
   </project>

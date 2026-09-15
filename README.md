@@ -65,6 +65,10 @@ Examples:
 - Setup for XWayland.
 ```
 $: EULA=1 DISTRO=debix-xwayland MACHINE=imx8mp-debix-model-a source imx-setup-release.sh -b build-debix
+$: EULA=1 DISTRO=debix-xwayland MACHINE=imx91-debix-bmb-13-a1 source imx-setup-release.sh -b build-debix
+$: EULA=1 DISTRO=debix-xwayland MACHINE=imx91-debix-bmb-13-a2 source imx-setup-release.sh -b build-debix
+$: EULA=1 DISTRO=debix-xwayland MACHINE=imx93-debix-bmb-13-a1 source imx-setup-release.sh -b build-debix
+$: EULA=1 DISTRO=debix-xwayland MACHINE=imx93-debix-bmb-13-a2 source imx-setup-release.sh -b build-debix
 ```
 
 Build an image:
